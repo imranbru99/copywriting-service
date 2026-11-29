@@ -242,5 +242,7 @@ Staff: drafting and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
